@@ -1,0 +1,33 @@
+{
+  "estimator": "RandomForestRegressor",
+  "python": "3.11",
+  "package_versions": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0"
+  },
+  "features": [
+    "Product_Weight",
+    "Product_Sugar_Content",
+    "Product_Allocated_Area",
+    "Product_MRP",
+    "Store_Size",
+    "Store_Location_City_Type",
+    "Store_Type",
+    "Product_Id_char",
+    "Store_Age_Years",
+    "Product_Type_Category"
+  ],
+  "store_age_reference_year": 2025,
+  "perishable_product_types": [
+    "Dairy",
+    "Meat",
+    "Fruits and Vegetables",
+    "Breakfast",
+    "Breads",
+    "Seafood",
+    "Frozen Foods"
+  ]
+}
